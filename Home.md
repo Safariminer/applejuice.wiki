@@ -1,0 +1,2 @@
+# Welcome to Applejuice
+Applejuice is a work-in-progress transpiled programming language aimed at cross-platform and easy game development. To start, go in "Releases" and download a transpiler, or go in the "transpiler" folder to get the freshest development builds. It currently transpiles to and thus piggybacks off of C++. And so you will need a C++ compiler like G++ which is included in GCC/Mingw.
